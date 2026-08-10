@@ -7,6 +7,9 @@
 
 namespace Spryker\Shared\SymfonyMessengerExtension\Dependency\Plugin;
 
+/**
+ * @deprecated Use {@link \Spryker\Shared\SymfonyMessengerExtension\Dependency\Plugin\AvailableTransportConfigProviderPluginInterface} instead.
+ */
 interface AvailableTransportProviderPluginInterface
 {
     /**
@@ -18,8 +21,7 @@ interface AvailableTransportProviderPluginInterface
      *
      * @api
      *
-     * @example
-     * return ['schedule_queue' => 'schedule://queue'];
+     * @deprecated Use {@link \Spryker\Shared\SymfonyMessengerExtension\Dependency\Plugin\AvailableTransportConfigProviderPluginInterface::getTransportConfigByTransportName()} instead.
      *
      * @return array<string, string>
      */
